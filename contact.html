@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Les Grands Prés</title>
+  <meta name="description" content="Contactez le refuge animalier Les Grands Prés à Bavans pour une adoption, un don ou une question.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <!-- En-tête -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="assets/icons/heart.avif" alt=""><span>Les Grands Prés</span></a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+      <img src="assets/icons/menu.avif" alt="">
+    </button>
+
+    <nav id="menu-principal" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Fil d’Ariane -->
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h1>Contact</h1>
+
+    <p class="chapo">
+      Une question sur un animal, une adoption, un don&nbsp;?
+      Écrivez-nous&nbsp;: nous répondons sous 48 heures.
+      Pour un animal trouvé, appelez-nous directement.
+    </p>
+
+    <!-- Formulaire de contact -->
+    <section class="formulaire-contact" aria-labelledby="titre-formulaire">
+      <h2 id="titre-formulaire">Écrivez-nous</h2>
+
+      <form action="#" method="post">
+
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+
+        <div class="champ">
+          <label for="courriel">Courriel</label>
+          <input type="email" id="courriel" name="courriel"
+            aria-describedby="aide-courriel" required>
+          <p id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+        </div>
+
+        <div class="champ">
+          <label for="telephone">Téléphone (facultatif)</label>
+          <input type="tel" id="telephone" name="telephone">
+        </div>
+
+        <div class="champ">
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet" required>
+            <option value="">Choisir un objet</option>
+            <option value="adoption">Adoption</option>
+            <option value="famille-accueil">Famille d’accueil</option>
+            <option value="don">Don</option>
+            <option value="animal-trouve">Animal trouvé</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <div class="champ">
+          <input type="checkbox" id="consentement"
+            name="consentement" required>
+          <label for="consentement">
+            J’accepte que mes données servent uniquement à traiter ma demande.
+          </label>
+        </div>
+
+        <button class="bouton" type="submit">Envoyer le message</button>
+
+      </form>
+    </section>
+
+    <!-- Nous trouver -->
+    <section class="nous-trouver" aria-labelledby="titre-adresse">
+      <h2 id="titre-adresse">Nous trouver</h2>
+
+      <address>
+        <p>2 chemin des Grands Prés, 25550 Bavans</p>
+        <p>Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+        <p>
+          <a href="mailto:adoption@refuge-lesgrandspres.fr">
+            adoption@refuge-lesgrandspres.fr
+          </a>
+        </p>
+        <p><a href="tel:+33353010022">03 53 01 00 22</a></p>
+      </address>
+
+      <h3>Plan d’accès</h3>
+
+      <!-- Ajouter ici l’image du plan d’accès -->
+      <img src="assets/img/plan-acces.avif"
+        alt="Plan d’accès au refuge Les Grands Prés à Bavans"
+        loading="lazy">
+
+    </section>
+
+  </main>
+
+   <!-- Pied de page -->
+  <footer class="site-footer">
+    <p class="logo">
+      <img src="assets/icons/heart.avif" alt="" aria-hidden="true">
+      Les Grands Prés
+    </p>
+
+    <address>
+      <p><strong>Refuge animalier</strong></p>
+      <p>2 chemin des Grands Prés, 25550 Bavans</p>
+      <p>accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</p>
+
+      <p>
+        <img src="assets/icons/icnecourriel.avif" alt="" aria-hidden="true">
+        <a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a>
+      </p>
+
+      <p>
+        <img src="assets/icons/icnetelephone.avif" alt="" aria-hidden="true">
+        <a href="tel:+33353010022">03 53 01 00 22</a>
+      </p>
+    </address>
+
+    <nav aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p class="copyright">© 2027 Les Grands Prés — association loi 1901</p>
+  </footer>
+
+</body>
+</html>

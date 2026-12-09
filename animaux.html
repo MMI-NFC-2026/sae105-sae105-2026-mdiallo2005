@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les animaux à l’adoption — Les Grands Prés</title>
+  <meta name="description" content="Chiens, chats et lapins à adopter au refuge Les Grands Prés, à Bavans. Filtrez par espèce et par âge.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <!-- En-tête -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="assets/icons/heart.avif" alt=""><span>Les Grands Prés</span></a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+      <img src="assets/icons/menu.avif" alt="">
+    </button>
+
+    <nav id="menu-principal" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Fil d’Ariane -->
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="animaux.html" aria-current="page">Les animaux</a></li>
+      </ol>
+    </nav>
+
+    <h1>Les animaux à l’adoption</h1>
+    <p class="chapo">Tous nos animaux sont identifiés, vaccinés et, à partir de six mois, stérilisés. Les frais d’adoption couvrent une partie de ces soins.</p>
+
+    <!-- Filtres : un vrai formulaire, sans JavaScript -->
+    <form class="filtres" action="animaux.html" method="get">
+      <fieldset>
+        <legend>Filtrer les animaux</legend>
+
+        <div class="champ">
+          <label for="espece">Espèce</label>
+          <select id="espece" name="espece">
+            <option value="">Toutes</option>
+            <option value="chiens">Chiens</option>
+            <option value="chats">Chats</option>
+            <option value="lapins">Lapins</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="age">Âge</label>
+          <select id="age" name="age">
+            <option value="">Tous</option>
+            <option value="jeune">Jeune</option>
+            <option value="adulte">Adulte</option>
+            <option value="senior">Senior</option>
+          </select>
+        </div>
+
+        <button class="bouton" type="submit">Filtrer</button>
+      </fieldset>
+    </form>
+
+    <p class="compteur">6 animaux à l’adoption</p>
+
+    <!-- Liste des 6 animaux -->
+    <ul class="cartes">
+      <li>
+        <article class="carte">
+          <img src="assets/img/gaia-carte.avif" alt="Gaïa, une chienne croisée berger au regard doux." loading="lazy">
+          <p class="etiquette">Chienne</p>
+          <h2><a href="gaia.html">Gaïa</a></h2>
+          <p>Femelle · 4 ans</p>
+          <p>Au refuge depuis <time datetime="2026-09">septembre 2026</time></p>
+        </article>
+      </li>
+      <li>
+        <article class="carte">
+          <img src="assets/img/tic.avif" alt="Tic, un jeune chat qui tend la patte à travers un grillage." loading="lazy">
+          <p class="etiquette">Chat</p>
+          <h2>Tic</h2>
+          <p>Mâle · 8 mois</p>
+          <p>Au refuge depuis <time datetime="2026-11">novembre 2026</time></p>
+        </article>
+      </li>
+      <li>
+        <article class="carte">
+          <img src="assets/img/biscotte.avif" alt="Biscotte, une lapine dans un tronc creux." loading="lazy">
+          <p class="etiquette">Lapine</p>
+          <h2>Biscotte</h2>
+          <p>Femelle · 2 ans</p>
+          <p>Au refuge depuis <time datetime="2026-10">octobre 2026</time></p>
+        </article>
+      </li>
+      <li>
+        <article class="carte">
+          <img src="assets/img/hector.avif" alt="Hector, un vieux chien au museau gris." loading="lazy">
+          <p class="etiquette">Chien</p>
+          <h2><a href="hector.html">Hector</a></h2>
+          <p>Mâle · 10 ans</p>
+          <p>Au refuge depuis <time datetime="2026-05">mai 2026</time></p>
+        </article>
+      </li>
+      <li>
+        <article class="carte">
+          <img src="assets/img/plume.avif" alt="Plume, une chatte tricolore." loading="lazy">
+          <p class="etiquette">Chatte</p>
+          <h2>Plume</h2>
+          <p>Femelle · 6 ans</p>
+          <p>Au refuge depuis <time datetime="2026-07">juillet 2026</time></p>
+        </article>
+      </li>
+      <li>
+        <article class="carte">
+          <img src="assets/img/rocky.avif" alt="Rocky, un jeune chien qui joue." loading="lazy">
+          <p class="etiquette">Chien</p>
+          <h2>Rocky</h2>
+          <p>Mâle · 1 an</p>
+          <p>Au refuge depuis <time datetime="2026-12">décembre 2026</time></p>
+        </article>
+      </li>
+    </ul>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <p class="logo">Les Grands Prés</p>
+
+    <address>
+      <p><strong>Refuge animalier</strong></p>
+      <p>2 chemin des Grands Prés, 25550 Bavans</p>
+      <p>accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</p>
+      <p><a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
+      <p><a href="tel:+33353010022">03 53 01 00 22</a></p>
+    </address>
+
+    <nav aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p class="copyright">© 2027 Les Grands Prés — association loi 1901</p>
+  </footer>  <!-- Pied de page -->
+  <footer class="site-footer">
+    <p class="logo">
+      <img src="assets/icons/heart.avif" alt="" aria-hidden="true">
+      Les Grands Prés
+    </p>
+
+    <address>
+      <p><strong>Refuge animalier</strong></p>
+      <p>2 chemin des Grands Prés, 25550 Bavans</p>
+      <p>accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</p>
+
+      <p>
+        <img src="assets/icons/icnecourriel.avif" alt="" aria-hidden="true">
+        <a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a>
+      </p>
+
+      <p>
+        <img src="assets/icons/icnetelephone.avif" alt="" aria-hidden="true">
+        <a href="tel:+33353010022">03 53 01 00 22</a>
+      </p>
+    </address>
+
+    <nav aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p class="copyright">© 2027 Les Grands Prés — association loi 1901</p>
+  </footer>
+
+</body>
+</html>

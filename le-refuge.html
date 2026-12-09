@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le refuge — Les Grands Prés</title>
+  <meta name="description" content="Créé en 1998 à Bavans, le refuge Les Grands Prés accueille chaque année près de 300 animaux grâce à 40 bénévoles et 3 salariés.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+      <!-- En-tête -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="assets/icons/heart.avif" alt=""><span>Les Grands Prés</span></a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+      <img src="assets/icons/menu.avif" alt="">
+    </button>
+
+    <nav id="menu-principal" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Fil d’Ariane -->
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="le-refuge.html" aria-current="page">Le refuge</a></li>
+      </ol>
+    </nav>
+
+    <h1>Le refuge</h1>
+    <p class="chapo">Créé en 1998 par une poignée d’habitants, le refuge des Grands Prés accueille chaque année près de 300 animaux abandonnés ou trouvés. Une association de 40 bénévoles et 3 salariés.</p>
+
+    <!-- Vidéo : à remplacer par ta vidéo Pexels et son fichier de sous-titres -->
+    <figure class="video">
+      <video controls preload="metadata">
+        <source src="assets/video/journee-au-refuge.mp4" type="video/mp4">
+        <track kind="captions" src="assets/video/journee-au-refuge.vtt" srclang="fr" label="Français" default>
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
+      <figcaption>Une journée au refuge — 1&nbsp;min 45, sous-titrée</figcaption>
+    </figure>
+
+    <!-- Notre histoire -->
+    <section aria-labelledby="titre-histoire">
+      <h2 id="titre-histoire">Notre histoire</h2>
+      <p>Tout a commencé dans une ancienne ferme de Bavans, avec dix enclos montés à la main et un vieux tracteur. Le refuge n’avait alors ni salarié ni subvention&nbsp;: seulement des habitants qui ne supportaient plus de voir des chiens attachés au bord de la route.</p>
+      <p>Aujourd’hui, le refuge compte une chatterie, quarante boxes chauffés et un pré de deux hectares. Il travaille avec quatre cliniques vétérinaires de l’agglomération et ne pratique aucune euthanasie de convenance.</p>
+    </section>
+
+    <!-- Citation -->
+    <section class="citation" aria-label="Citation du président">
+      <figure>
+        <blockquote>
+          <p>«&nbsp;Un refuge qui marche bien, c’est un refuge qui se vide.&nbsp;»</p>
+        </blockquote>
+        <figcaption>Jean-Marc Faivre, président</figcaption>
+      </figure>
+    </section>
+
+    <!-- L’équipe -->
+    <section aria-labelledby="titre-equipe">
+      <h2 id="titre-equipe">L’équipe</h2>
+      <ul class="equipe">
+        <li>
+          <p class="nom">Jean-Marc Faivre</p>
+          <p class="role">Président</p>
+        </li>
+        <li>
+          <p class="nom">Amina Haddad</p>
+          <p class="role">Soigneuse animalière</p>
+        </li>
+        <li>
+          <p class="nom">Lucie Perrin</p>
+          <p class="role">Responsable des adoptions</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Nos partenaires : les logos sont à dessiner, les noms restent le texte de la page -->
+    <section aria-labelledby="titre-partenaires">
+      <h2 id="titre-partenaires">Nos partenaires</h2>
+      <ul class="partenaires">
+        <li>Clinique vétérinaire des Tilleuls</li>
+        <li>Croquettes &amp; Cie</li>
+        <li>Pharmacie du Pont</li>
+        <li>Collège des Lumières</li>
+      </ul>
+    </section>
+
+  </main>
+
+    <!-- Pied de page -->
+  <footer class="site-footer">
+    <p class="logo">
+      <img src="assets/icons/heart.avif" alt="" aria-hidden="true">
+      Les Grands Prés
+    </p>
+
+    <address>
+      <p><strong>Refuge animalier</strong></p>
+      <p>2 chemin des Grands Prés, 25550 Bavans</p>
+      <p>accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</p>
+
+      <p>
+        <img src="assets/icons/icnecourriel.avif" alt="" aria-hidden="true">
+        <a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a>
+      </p>
+
+      <p>
+        <img src="assets/icons/icnetelephone.avif" alt="" aria-hidden="true">
+        <a href="tel:+33353010022">03 53 01 00 22</a>
+      </p>
+    </address>
+
+    <nav aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <p class="copyright">© 2027 Les Grands Prés — association loi 1901</p>
+  </footer>
+</body>
+</html>
