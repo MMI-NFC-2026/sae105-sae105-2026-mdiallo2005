@@ -339,3 +339,95 @@ h3 {
 .accroche img {
   border-radius: var(--rayon-arche) var(--rayon-arche) var(--rayon-doux) var(--rayon-doux);
 }
+/* ===== Visionneuse de photos ===== */
+.photo-ouvrir {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: zoom-in;
+}
+
+.photo-ouvrir img {
+  width: 100%;
+}
+
+.visionneuse {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--espace-64) var(--espace-16);
+  border: none;
+  background: var(--surface-foncee);
+  color: var(--texte-inverse);
+}
+
+.visionneuse[open] {
+  display: grid;
+  place-items: center;
+}
+
+.visionneuse figure {
+  margin: 0;
+  text-align: center;
+}
+
+.visionneuse-image {
+  max-width: 100%;
+  max-height: 65vh;
+  margin-inline: auto;
+  border-radius: var(--rayon-doux);
+  object-fit: contain;
+}
+
+.visionneuse-legende {
+  margin-top: var(--espace-12);
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire-inverse);
+}
+
+.visionneuse button {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--bordure-sur-fonce);
+  border-radius: var(--rayon-pilule);
+  background: transparent;
+  color: var(--texte-inverse);
+  cursor: pointer;
+}
+
+.visionneuse button:focus-visible {
+  outline-color: var(--texte-secondaire-inverse);
+}
+
+.visionneuse [hidden] {
+  display: none;
+}
+
+.visionneuse-fermer {
+  top: var(--espace-16);
+  right: var(--espace-16);
+}
+
+.visionneuse-precedent {
+  bottom: var(--espace-24);
+  left: var(--espace-16);
+}
+
+.visionneuse-suivant {
+  bottom: var(--espace-24);
+  right: var(--espace-16);
+}
+
+body:has(.visionneuse[open]) {
+  overflow: hidden;
+}
