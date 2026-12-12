@@ -1,4 +1,31 @@
 /*
+ * Menu mobile
+ * Pages où on le voit : toutes les pages du site
+ */
+const bouton = document.querySelector(".menu-toggle");
+const entete = document.querySelector(".site-header");
+
+if (bouton && entete) {
+  const icone = bouton.querySelector("img");
+
+  const basculer = () => {
+    const ouvert = bouton.getAttribute("aria-expanded") === "true";
+    bouton.setAttribute("aria-expanded", String(!ouvert));
+    bouton.setAttribute("aria-label", ouvert ? "Ouvrir le menu" : "Fermer le menu");
+    entete.classList.toggle("menu-ouvert", !ouvert);
+    icone.src = ouvert ? "assets/icons/menu.avif" : "assets/icons/x.avif";
+  };
+
+  bouton.addEventListener("click", basculer);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && entete.classList.contains("menu-ouvert")) {
+      basculer();
+      bouton.focus();
+    }
+  });
+}
+/*
  * Visionneuse de photos (ticket n° 3)
  * Pages où on la voit :
  *   - gaia.html   : fiche de Gaïa
