@@ -7,7 +7,7 @@
   <meta name="description" content="Contactez le refuge animalier Les Grands Prés à Bavans pour une adoption, un don ou une question.">
   <link rel="stylesheet" href="css/style.css">
 <script src="src/js/script.js" defer></script></head>
-<body>
+<body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><clipPath id="vague" clipPathUnits="objectBoundingBox"><path d="M0,1 L0,0.55 C0.15,0.05 0.3,0.05 0.5,0.5 C0.7,0.95 0.85,0.95 1,0.3 L1,1 Z"/></clipPath></svg>
 
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
@@ -56,19 +56,19 @@
 
         <div class="champ">
           <label for="nom">Nom</label>
-          <input type="text" id="nom" name="nom" required>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
         </div>
 
         <div class="champ">
           <label for="courriel">Courriel</label>
-          <input type="email" id="courriel" name="courriel"
+          <input type="email" id="courriel" name="courriel"autocomplete="email" aria-describedby="aide-courriel" required>
             aria-describedby="aide-courriel" required>
           <p id="aide-courriel">Pour vous répondre — jamais transmis.</p>
         </div>
 
         <div class="champ">
           <label for="telephone">Téléphone (facultatif)</label>
-          <input type="tel" id="telephone" name="telephone">
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel">
         </div>
 
         <div class="champ">
@@ -108,7 +108,7 @@
 
       <address>
         <p>2 chemin des Grands Prés, 25550 Bavans</p>
-        <p>Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+        <p>accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</p>
         <p>
           <a href="mailto:adoption@refuge-lesgrandspres.fr">
             adoption@refuge-lesgrandspres.fr
