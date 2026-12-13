@@ -336,8 +336,111 @@ h3 {
   font-size: var(--taille-petit);
   color: var(--texte-secondaire-inverse);
 }
+
+/* ===== Rythme des textes ===== */
+main p {
+  margin: 0 0 var(--espace-16);
+}
+
+main h1,
+main h2 {
+  margin-bottom: var(--espace-16);
+}
+
+main section {
+  margin-top: var(--espace-32);
+}
+
+/* ===== Accroche ===== */
+.accroche {
+  display: grid;
+  justify-items: start;
+  gap: var(--espace-8);
+}
+
+.accroche .bouton {
+  margin-bottom: var(--espace-16);
+}
+
 .accroche img {
+  width: 100%;
   border-radius: var(--rayon-arche) var(--rayon-arche) var(--rayon-doux) var(--rayon-doux);
+}
+
+/* ===== Liste d'animaux ===== */
+.liste-animaux {
+  margin-inline: calc(-1 * var(--espace-24));
+  padding: var(--espace-32) var(--espace-24);
+  background: var(--surface-carte);
+}
+
+.cartes {
+  list-style: none;
+  margin: 0 0 var(--espace-24);
+  padding: 0;
+  display: grid;
+  gap: var(--espace-24);
+}
+
+@media (min-width: 48em) {
+  .cartes {
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  }
+}
+
+/* ===== Carte d'animal ===== */
+.carte {
+  overflow: hidden;
+  border: 1px solid var(--bordure-defaut);
+  border-radius: var(--rayon-grand) var(--rayon-petit) var(--rayon-grand) var(--rayon-petit);
+  background: var(--surface-page);
+}
+
+.carte > img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.carte .etiquette {
+  margin: var(--espace-16) var(--espace-16) var(--espace-8);
+}
+
+.carte h2,
+.carte h3 {
+  margin: 0 var(--espace-16) var(--espace-8);
+  font-size: var(--taille-titre-3);
+  font-weight: 600;
+}
+
+.carte h2 a,
+.carte h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.carte p:not(.etiquette) {
+  margin: 0 var(--espace-16) var(--espace-8);
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+.carte > :last-child {
+  margin-bottom: var(--espace-16);
+}
+
+.carte .information,
+.carte .date {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-8);
+}
+
+.carte .information img,
+.carte .date img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
 }
 /* ===== Visionneuse de photos ===== */
 .photo-ouvrir {
@@ -430,4 +533,415 @@ h3 {
 
 body:has(.visionneuse[open]) {
   overflow: hidden;
+}
+
+/* ===== Mise en page générale ===== */
+main {
+  padding: var(--espace-24) var(--espace-24) var(--espace-64);
+}
+
+/* ===== Bouton ===== */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espace-8);
+  min-height: 48px;
+  padding: var(--espace-12) var(--espace-24);
+  border: none;
+  border-radius: var(--rayon-pilule);
+  background: var(--accent-principal);
+  color: var(--texte-inverse);
+  font-family: var(--police-texte);
+  font-size: var(--taille-corps);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: var(--surface-foncee);
+}
+
+/* ===== Étiquette ===== */
+.etiquette {
+  display: inline-block;
+  margin: 0;
+  padding: var(--espace-4) var(--espace-12);
+  border-radius: var(--rayon-pilule);
+  background: var(--surface-etiquette);
+  color: var(--texte-principal);
+  font-size: var(--taille-petit);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ===== Étapes : Adopter, comment ça se passe ? ===== */
+.etapes ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--espace-24);
+  counter-reset: etape;
+}
+
+.etapes li {
+  display: grid;
+  grid-template-columns: var(--espace-32) 1fr;
+  column-gap: var(--espace-16);
+  counter-increment: etape;
+}
+
+.etapes li::before {
+  content: counter(etape);
+  grid-row: 1 / span 2;
+  font-family: var(--police-titre);
+  font-size: var(--taille-titre-2);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent-principal);
+}
+
+.etapes h3,
+.etapes p {
+  grid-column: 2;
+  margin: 0;
+}
+
+.etapes p {
+  margin-top: var(--espace-4);
+  color: var(--texte-secondaire);
+}
+
+/* ===== Témoignage ===== */
+.temoignage {
+  margin-inline: calc(-1 * var(--espace-24));
+  padding: var(--espace-32) var(--espace-24);
+  background: var(--surface-foncee);
+  color: var(--texte-inverse);
+}
+
+.temoignage figure,
+.temoignage blockquote {
+  margin: 0;
+}
+
+.temoignage blockquote p {
+  margin: 0 0 var(--espace-16);
+  font-family: var(--police-titre);
+  font-size: var(--taille-titre-3);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.temoignage figcaption {
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire-inverse);
+}
+
+/* ===== Appel final ===== */
+.appel {
+  margin-inline: calc(-1 * var(--espace-24));
+  padding: var(--espace-32) var(--espace-24);
+  background: var(--surface-carte);
+}
+ /* ===== Séparateurs ondulés (défi de la charte) ===== */
+.liste-animaux,
+.temoignage,
+.appel {
+  margin-top: var(--espace-64);
+}
+
+.liste-animaux,
+.temoignage,
+.appel,
+.site-footer {
+  position: relative;
+}
+
+.liste-animaux::before,
+.temoignage::before,
+.appel::before,
+.site-footer::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: var(--espace-32);
+  background: inherit;
+  clip-path: url(#vague);
+  pointer-events: none;
+}
+ /* ===== Fil d'Ariane ===== */
+.fil-ariane ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espace-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+.fil-ariane li {
+  display: flex;
+  align-items: center;
+}
+
+.fil-ariane li + li::before {
+  content: "/";
+  margin-right: var(--espace-8);
+}
+
+.fil-ariane a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+}
+
+/* ===== Fiche d'un animal ===== */
+.fiche > header .etiquette {
+  margin-bottom: var(--espace-8);
+}
+
+.photo-principale {
+  margin: var(--espace-24) 0 0;
+}
+
+.photo-principale img,
+.galerie img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.photo-principale img {
+  aspect-ratio: 3 / 2;
+  border-radius: var(--rayon-arche) var(--rayon-arche) var(--rayon-doux) var(--rayon-doux);
+}
+
+.photo-principale figcaption {
+  margin-top: var(--espace-8);
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+/* ===== Infos pratiques ===== */
+.infos-pratiques {
+  padding: var(--espace-24);
+  border-radius: var(--rayon-grand) var(--rayon-petit) var(--rayon-grand) var(--rayon-petit);
+  background: var(--surface-carte);
+}
+
+.infos-pratiques dl {
+  display: grid;
+  gap: var(--espace-16);
+  margin: 0 0 var(--espace-24);
+}
+
+.infos-pratiques dt {
+  font-size: var(--taille-petit);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--texte-secondaire);
+}
+
+.infos-pratiques dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* ===== Listes à coches ===== */
+.points li + li {
+  margin-top: var(--espace-12);
+}
+
+/* ===== Galerie ===== */
+.galerie ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--espace-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.galerie img {
+  aspect-ratio: 1;
+  border-radius: var(--rayon-arche-petite) var(--rayon-arche-petite) var(--rayon-doux) var(--rayon-doux);
+}
+
+/* ===== Parrainage ===== */
+.parrainage {
+  padding: var(--espace-24);
+  border: 1px solid var(--bordure-defaut);
+  border-radius: var(--rayon-petit) var(--rayon-grand) var(--rayon-petit) var(--rayon-grand);
+}
+
+.parrainage .points {
+  margin-bottom: var(--espace-24);
+}
+
+/* ===== Un autre compagnon ===== */
+.autre-compagnon {
+  margin-top: var(--espace-64);
+}
+ 
+/* ===== Formulaires (contact et filtres) ===== */
+.champ {
+  margin-bottom: var(--espace-16);
+}
+
+.champ label {
+  display: block;
+  margin-bottom: var(--espace-4);
+  font-weight: 700;
+}
+
+.champ input:not([type="checkbox"]),
+.champ select,
+.champ textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--espace-12);
+  border: 1px solid var(--bordure-champ);
+  border-radius: var(--rayon-doux);
+  background: var(--surface-page);
+  color: inherit;
+  font: inherit;
+}
+
+.champ p {
+  margin: var(--espace-4) 0 0;
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+.champ:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-12);
+}
+
+.champ input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: var(--espace-8) 0 0;
+  accent-color: var(--accent-principal);
+}
+
+.champ:has(input[type="checkbox"]) label {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.filtres fieldset {
+  margin: var(--espace-24) 0;
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-defaut);
+  border-radius: var(--rayon-grand) var(--rayon-petit) var(--rayon-grand) var(--rayon-petit);
+}
+
+.filtres legend {
+  padding-inline: var(--espace-8);
+  font-weight: 700;
+}
+
+.compteur {
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+/* ===== Contact ===== */
+.nous-trouver address {
+  font-style: normal;
+}
+
+.plan {
+  margin: 0;
+}
+
+.plan img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--rayon-grand) var(--rayon-petit) var(--rayon-grand) var(--rayon-petit);
+}
+
+.plan figcaption {
+  margin-top: var(--espace-8);
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+/* ===== Le refuge ===== */
+.video {
+  margin: var(--espace-24) 0 0;
+}
+
+.video video {
+  width: 100%;
+  border-radius: var(--rayon-grand) var(--rayon-petit) var(--rayon-grand) var(--rayon-petit);
+}
+
+.video figcaption {
+  margin-top: var(--espace-8);
+  font-size: var(--taille-petit);
+  color: var(--texte-secondaire);
+}
+
+.citation blockquote {
+  margin: 0;
+}
+
+.citation blockquote p {
+  font-family: var(--police-titre);
+  font-size: var(--taille-titre-2);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.citation figcaption {
+  color: var(--texte-secondaire);
+}
+
+.equipe,
+.partenaires {
+  display: grid;
+  gap: var(--espace-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.equipe .nom {
+  margin: 0;
+  font-weight: 700;
+}
+
+.equipe .role {
+  margin: 0;
+  color: var(--texte-secondaire);
+}
+
+.partenaires li {
+  padding: var(--espace-16);
+  border: 1px solid var(--bordure-defaut);
+  border-radius: var(--rayon-doux);
+}
+
+/* ===== Page 404 ===== */
+.erreur {
+  display: grid;
+  justify-items: start;
+  gap: var(--espace-8);
 }
